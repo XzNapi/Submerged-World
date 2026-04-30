@@ -1,0 +1,24 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "ambient.underwater.loop": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/ambient/underwater/underwater",
+          "volume": 0.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "ambient.underwater.enter": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/ambient/underwater/enter",
+          "volume": 0.8
+        }
+      ]
+    }
+  }
+}

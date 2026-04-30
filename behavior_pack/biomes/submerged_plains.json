@@ -1,0 +1,32 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:biome": {
+    "description": {
+      "identifier": "submerged_plains"
+    },
+    "components": {
+      "minecraft:climate": {
+        "temperature": 0.5,
+        "downfall": 0.8,
+        "snow_accumulation": [0.0, 0.0]
+      },
+      "minecraft:overworld_height": {
+        "noise_type": "default"
+      },
+      "minecraft:surface_parameters": {
+        "sea_level": 128,
+        "sea_floor_depth": 7,
+        "sea_floor_material": "minecraft:dirt",
+        "foundation_material": "minecraft:stone",
+        "mid_material": "minecraft:dirt",
+        "top_material": "minecraft:grass"
+      },
+      "minecraft:overworld_generation_rules": {
+        "hills_transformation": "plains",
+        "mutate_transformation": "plains",
+        "shore_transformation": "beach",
+        "river_transformation": "river"
+      }
+    }
+  }
+}

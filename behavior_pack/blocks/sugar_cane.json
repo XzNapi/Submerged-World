@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "minecraft:sugar_cane"
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.0
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "sugar_cane",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:random_ticking": {
+        "on_tick": {
+          "event": "grow"
+        }
+      },
+      "tag:plant": {}
+    }
+  }
+}
